@@ -37,7 +37,7 @@
     {% if post.read_time %}
       <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
     {% endif %}
-    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description"><span data-lang-block="en">{{ post.citation }}</span><span data-lang-block="zh">{{ post.citation_zh | default: post.citation }}</span></p> {% endif %}
+    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description"><span data-lang-block="en">{{ post.citation }}</span><span data-lang-block="zh">{{ post.citation_zh | default: post.citation | replace: 'ICRA', '<span style="color: #c62828;">ICRA</span>' }}</span></p> {% endif %}
     </li>
  </article>
 </div>
