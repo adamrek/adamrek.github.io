@@ -37,7 +37,7 @@
     {% if post.read_time %}
       <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
     {% endif %}
-    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description"><span data-lang-block="en">{{ post.citation }}</span><span data-lang-block="zh">{{ post.citation_zh | default: post.citation | replace: 'ICRA', '<span style="color: #c62828;">ICRA</span>' }}{% if post.venue contains '(ICRA)' %} <span style="color: #c62828;">（机器人顶会）</span>{% endif %}</span></p> {% endif %}
+    {% if post.venue%}<p class="archive__item-excerpt" itemprop="description"><span data-lang-block="en">{{ post.citation }}</span><span data-lang-block="zh">{{ post.citation_zh | default: post.citation | replace: 'ICRA', '<span style="color: #c62828;">ICRA</span>' }}{% if post.venue contains '(ICRA)' %} <span style="color: #c62828;">（机器人顶会）</span>{% elsif post.venue == 'Frontiers in Bioengineering and Biotechnology' %} <span style="color: #c62828;">（SCI 期刊）</span>{% endif %}</span></p> {% endif %}
     </li>
  </article>
 </div>

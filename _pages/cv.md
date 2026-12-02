@@ -16,7 +16,7 @@ Ph.D. student in Intelligence Science and Technology at **Kyoto University** and
 
 <div class="cv-download-links">
   <a class="btn btn--primary" href="/cv_pdf/Kai_Ren_CV_en.pdf?v=20261006">Download CV (English)</a>
-  <a class="btn" href="/cv_pdf/Kai_Ren_CV_cn.pdf?v=20261202-2">Download CV (Chinese)</a>
+  <a class="btn" href="/cv_pdf/Kai_Ren_CV_cn.pdf?v=20261202-3">Download CV (Chinese)</a>
 </div>
 
 ## Education
@@ -89,7 +89,7 @@ Ph.D. student in Intelligence Science and Technology at **Kyoto University** and
 京都大学**智能科学与技术方向博士研究生**，<span style="color: #c62828;">日本理化学研究所（RIKEN）</span>**人机协作研究团队**研究实习生。研究方向包括基于肌电的生理信号建模、动作意图预测，以及面向辅助系统的实时智能交互，应用场景包括座椅式和可穿戴辅助设备。本人关注与生理感知、多模态感知、以人为中心的智能系统相关的科研、研究工程和应用机器学习机会。
 
 <div class="cv-download-links">
-  <a class="btn btn--primary" href="/cv_pdf/Kai_Ren_CV_cn.pdf?v=20261202-2">下载中文简历</a>
+  <a class="btn btn--primary" href="/cv_pdf/Kai_Ren_CV_cn.pdf?v=20261202-3">下载中文简历</a>
   <a class="btn" href="/cv_pdf/Kai_Ren_CV_en.pdf?v=20261006">下载英文简历</a>
 </div>
 
