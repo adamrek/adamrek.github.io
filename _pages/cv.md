@@ -12,11 +12,11 @@ redirect_from:
 
 ## Summary
 
-Ph.D. student in Intelligence Science and Technology at **Kyoto University** and research trainee in the **Man-Machine Collaboration Research Team at RIKEN**. My research focuses on EMG-based physiological signal modeling, motion intention prediction, and real-time intelligent interaction for assistive systems, including chair-based and wearable support devices. I am interested in research science, research engineering, and applied machine learning opportunities related to physiological sensing, multimodal perception, and human-centered intelligent systems.
+Ph.D. student in Intelligence Science and Technology at **Kyoto University** and research trainee in the **Man-Machine Collaboration Research Team at RIKEN**. My experience spans EMG acquisition, model training, **online prediction**, and **closed-loop system integration** for chair-based assistive prototypes. My engineering focus includes **real-time inference latency**, the path from prediction to device response, online evaluation, and system-level validation. I am interested in research engineering and applied machine learning roles involving physiological sensing and assistive robotics.
 
 <div class="cv-download-links">
-  <a class="btn btn--primary" href="/cv_pdf/Kai_Ren_CV_en.pdf?v=20261006">Download CV (English)</a>
-  <a class="btn" href="/cv_pdf/Kai_Ren_CV_cn.pdf?v=20261202-3">Download CV (Chinese)</a>
+  <a class="btn btn--primary" href="/cv_pdf/Kai_Ren_CV_en.pdf?v=20261203">Download CV (English)</a>
+  <a class="btn" href="/cv_pdf/Kai_Ren_CV_cn.pdf?v=20261203">Download CV (Chinese)</a>
 </div>
 
 ## Education
@@ -43,9 +43,9 @@ Ph.D. student in Intelligence Science and Technology at **Kyoto University** and
 - **Research Trainee**, RIKEN, Japan<br>
   *Man-Machine Collaboration Research Team*<br>
   Dec 2021 - Present
-  - Develop EMG-based sensing and prediction methods for sit-to-stand and stand-to-sit motion analysis in assistive systems
-  - Design real-time signal processing and neural network pipelines for motion intention prediction from physiological signals
-  - Build and integrate experimental systems for closed-loop control of motorized assistive devices, including chair-based support systems
+  - **Online prediction:** develop EMG-based motion intent models for sit-to-stand and stand-to-sit transitions and integrate trained models into online inference pipelines
+  - **Real-time inference latency:** design signal processing and neural inference pipelines with attention to timing across acquisition, preprocessing, inference, and control communication
+  - **Closed-loop system integration:** connect EMG acquisition, online prediction, and motorized device control in chair-based assistive prototypes
   - Prototype EMG sensing hardware, including electrode fabrication, soldering, and signal acquisition setup
   - Conduct data collection, model training, online evaluation, and system-level validation for human-machine interaction tasks
 
@@ -63,7 +63,7 @@ Ph.D. student in Intelligence Science and Technology at **Kyoto University** and
 - **Machine Learning / AI:** PyTorch, deep learning for biosignals and time-series data, neural network-based motion prediction
 - **Signal Processing:** EMG acquisition, preprocessing, feature extraction, physiological signal analysis, real-time signal processing
 - **Motion Capture:** OptiTrack motion capture system, experimental calibration, data collection, and multi-sensor synchronization
-- **Systems & Control:** real-time inference pipeline development, closed-loop experimental systems, assistive device integration, motorized system control
+- **Systems & Control:** real-time inference pipeline development, **online prediction**, **closed-loop system integration**, assistive device integration, motorized system control
 - **Hardware Prototyping:** electrode fabrication, soldering, circuit assembly, EMG sensor setup
 - **Tools:** Linux, Git
 
@@ -86,11 +86,11 @@ Ph.D. student in Intelligence Science and Technology at **Kyoto University** and
 
 ## 个人概况
 
-京都大学**智能科学与技术方向博士研究生**，<span style="color: #c62828;">日本理化学研究所（RIKEN）</span>**人机协作研究团队**研究实习生。研究方向包括基于肌电的生理信号建模、动作意图预测，以及面向辅助系统的实时智能交互，应用场景包括座椅式和可穿戴辅助设备。本人关注与生理感知、多模态感知、以人为中心的智能系统相关的科研、研究工程和应用机器学习机会。
+京都大学**智能科学与技术方向博士研究生**，<span style="color: #c62828;">日本理化学研究所（RIKEN）</span>**人机协作研究团队**研究实习生。具备从肌电采集、模型训练到**在线预测**与**闭环系统集成**的全流程经验，将动作意图预测模型接入座椅式辅助设备的实时实验系统。关注**实时推理延迟**及预测结果到设备响应的完整流程，结合在线评估与系统级验证开展研究，面向生理感知、辅助机器人相关的研究工程与应用机器学习岗位。
 
 <div class="cv-download-links">
-  <a class="btn btn--primary" href="/cv_pdf/Kai_Ren_CV_cn.pdf?v=20261202-3">下载中文简历</a>
-  <a class="btn" href="/cv_pdf/Kai_Ren_CV_en.pdf?v=20261006">下载英文简历</a>
+  <a class="btn btn--primary" href="/cv_pdf/Kai_Ren_CV_cn.pdf?v=20261203">下载中文简历</a>
+  <a class="btn" href="/cv_pdf/Kai_Ren_CV_en.pdf?v=20261203">下载英文简历</a>
 </div>
 
 ## 教育经历
@@ -117,9 +117,9 @@ Ph.D. student in Intelligence Science and Technology at **Kyoto University** and
 - **研究实习生**，<span style="color: #c62828;">日本理化学研究所（RIKEN）</span>，日本<br>
   *人机协作研究团队*<br>
   2021 年 12 月 - 至今
-  - 开发基于肌电的感知与预测方法，用于辅助系统中的坐站和站坐动作分析
-  - 设计面向生理信号动作意图预测的实时信号处理和神经网络流程
-  - 构建并集成用于电动辅助设备闭环控制的实验系统，包括座椅式辅助系统
+  - **在线预测：** 开发基于肌电的坐站和站坐动作意图预测模型，将离线训练模型接入在线推理流程
+  - **实时推理延迟：** 设计实时信号处理与神经网络推理流程，关注采集、预处理、推理与控制通信各环节的时延
+  - **闭环系统集成：** 连接肌电采集、在线预测与电动辅助设备控制，构建座椅式辅助原型的闭环实验系统
   - 制作肌电感知硬件原型，包括电极制作、焊接和信号采集配置
   - 面向人机交互任务开展数据采集、模型训练、在线评估和系统级验证
 
@@ -137,7 +137,7 @@ Ph.D. student in Intelligence Science and Technology at **Kyoto University** and
 - **机器学习 / 人工智能：** PyTorch，生物信号与时序数据深度学习，基于神经网络的运动预测
 - **信号处理：** 肌电采集、预处理、特征提取、生理信号分析、实时信号处理
 - **运动捕捉：** OptiTrack 运动捕捉系统，实验标定，数据采集与多传感器同步
-- **系统与控制：** 实时推理流程开发，闭环实验系统，辅助设备集成，电机系统控制
+- **系统与控制：** 实时推理流程开发，**在线预测**，**闭环系统集成**，辅助设备集成，电机系统控制
 - **硬件原型：** 电极制作、焊接、电路装配、肌电传感器配置
 - **工具：** Linux, Git
 

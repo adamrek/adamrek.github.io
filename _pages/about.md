@@ -17,7 +17,7 @@ redirect_from:
   </p>
   <div class="home-actions" aria-label="Primary links">
     <a class="btn btn--primary" href="/publications/">Publications</a>
-    <a class="btn" href="/cv_pdf/Kai_Ren_CV_en.pdf?v=20261006">CV PDF</a>
+    <a class="btn" href="/cv_pdf/Kai_Ren_CV_en.pdf?v=20261203">CV PDF</a>
     <a class="btn" href="mailto:ren.kai.34k@st.kyoto-u.ac.jp">Email</a>
   </div>
   <p class="home-secondary-links">
@@ -25,7 +25,7 @@ redirect_from:
     <span aria-hidden="true">/</span>
     <a href="/cv/">Full CV</a>
     <span aria-hidden="true">/</span>
-    <a href="/cv_pdf/Kai_Ren_CV_cn.pdf?v=20261202-3">Chinese CV PDF</a>
+    <a href="/cv_pdf/Kai_Ren_CV_cn.pdf?v=20261203">Chinese CV PDF</a>
   </p>
 </div>
 
@@ -115,7 +115,7 @@ redirect_from:
   </p>
   <div class="home-actions" aria-label="主要链接">
     <a class="btn btn--primary" href="/publications/">论文</a>
-    <a class="btn" href="/cv_pdf/Kai_Ren_CV_cn.pdf?v=20261202-3">中文简历 PDF</a>
+    <a class="btn" href="/cv_pdf/Kai_Ren_CV_cn.pdf?v=20261203">中文简历 PDF</a>
     <a class="btn" href="mailto:ren.kai.34k@st.kyoto-u.ac.jp">联系我</a>
   </div>
   <p class="home-secondary-links">
@@ -123,7 +123,7 @@ redirect_from:
     <span aria-hidden="true">/</span>
     <a href="/cv/">完整简历</a>
     <span aria-hidden="true">/</span>
-    <a href="/cv_pdf/Kai_Ren_CV_en.pdf?v=20261006">英文简历 PDF</a>
+    <a href="/cv_pdf/Kai_Ren_CV_en.pdf?v=20261203">英文简历 PDF</a>
   </p>
 </div>
 
